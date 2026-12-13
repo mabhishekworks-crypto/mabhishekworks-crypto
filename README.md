@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="github-banner.png" width="100%" alt="Abhishek M"/>
-</p>
-
 # Hey, I'm Abhishek Muruganandam 👋
 
 ### Electronics & Communication Engineer | Software Engineering | AI/ML | Intelligent Systems
