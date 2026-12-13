@@ -1,16 +1,59 @@
-## Hi there 👋
+# Hey, I'm Abhishek Muruganandam 👋
 
-<!--
-**mabhishekworks-crypto/mabhishekworks-crypto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Electronics & Communication Engineer | Software Engineering | AI/ML | Intelligent Systems
 
-Here are some ideas to get you started:
+I'm an engineering student passionate about building technology that solves real-world problems. I enjoy working across software development, machine learning, intelligent systems, and embedded technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I believe in learning by building, experimenting with new technologies, and continuously improving my engineering skills.
+
+---
+
+### 🚀 What I'm Working On
+
+- ✈️ **AeroGuard** – Aircraft Engine Health Monitoring and Failure Prediction System.
+- 🎙️ **Voice** – Code-switched Tamil-English Speech Recognition System.
+- 🤖 Exploring Machine Learning, Deep Learning, and AI-powered applications.
+- 💻 Strengthening Data Structures, Algorithms, and Software Engineering fundamentals.
+
+### 🛠️ Tech Stack
+
+**Programming Languages**
+- Python
+- C
+- Embedded C
+
+**AI / Machine Learning**
+- Machine Learning
+- Deep Learning
+- Natural Language Processing
+- Speech Recognition
+
+**Tools & Technologies**
+- Git & GitHub
+- Streamlit
+- VS Code
+- Jupyter Notebook
+- ESP32
+
+### 📌 Featured Projects
+
+- **AeroGuard** – Aircraft Engine Failure Risk Detection and Remaining Useful Life Prediction.
+- **Voice** – Code-switched Speech Recognition for Indian Languages.
+- **Lactose Intolerance Prediction** – Machine Learning-based prediction application.
+- **ESP32-CAM Smart Car** – Embedded systems and camera-based project.
+
+### 🎯 Current Goals
+
+- Become a strong Software Engineer.
+- Build production-ready projects.
+- Improve problem-solving and DSA skills.
+- Explore AI and intelligent system architectures.
+- Contribute to meaningful engineering projects.
+
+### 🤝 Let's Connect
+
+- GitHub: [@mabhishekworks-crypto](https://github.com/mabhishekworks-crypto)
+
+---
+
+*"Build things that matter. Keep learning. Never stop improving."*
