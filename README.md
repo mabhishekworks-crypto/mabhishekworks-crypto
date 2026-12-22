@@ -76,3 +76,11 @@ I believe in learning by building, experimenting with new technologies, and cont
 ---
 
 *"Build things that matter. Keep learning. Never stop improving."*
+## 📜 Professional Credentials
+
+### ElevanceSkills – Data Science Internship
+
+- 📄 [Internship Experience Letter](ElevanceSkills-Data%20Science-Experience-Letter.pdf)
+- 🏆 [Letter of Recommendation](ElevanceSkills-Data%20Science-LOR-Letter.pdf)
+
+**Internship Duration:** December 10 – December 22, 2026
