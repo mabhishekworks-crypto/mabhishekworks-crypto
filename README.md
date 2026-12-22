@@ -82,5 +82,5 @@ I believe in learning by building, experimenting with new technologies, and cont
 
 - 📄 [Internship Experience Letter](ElevanceSkills-Data%20Science-Experience-Letter.pdf)
 - 🏆 [Letter of Recommendation](ElevanceSkills-Data%20Science-LOR-Letter.pdf)
-
+- 🎓 [Data Science Internship Certificate](elevanceskills-Data-Science-Internship-Certificate.pdf)
 **Internship Duration:** December 10 – December 22, 2026
