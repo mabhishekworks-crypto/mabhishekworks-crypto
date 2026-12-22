@@ -46,6 +46,21 @@ I believe in learning by building, experimenting with new technologies, and cont
 - **Lactose Intolerance Prediction** – Machine Learning-based prediction application.
 - **ESP32-CAM Smart Car** – Embedded systems and camera-based project.
 
+## 💼 Professional Experience
+
+### Data Science Intern | ElevanceSkills
+📅 December 10, 2026 – December 22, 2026
+
+- Contributed to a Data Science project.
+- Demonstrated analytical thinking and problem-solving abilities.
+- Collaborated with team members and demonstrated professional communication.
+- Received an official Internship Experience Letter and Letter of Recommendation.
+
+**Skills:** Data Science | Analytical Thinking | Problem Solving | Teamwork | Communication
+
+**Credentials:**
+- Internship Experience Letter
+- Letter of Recommendation
 ### 🎯 Current Goals
 
 - Become a strong Software Engineer.
