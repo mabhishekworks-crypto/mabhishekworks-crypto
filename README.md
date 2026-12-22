@@ -78,9 +78,10 @@ I believe in learning by building, experimenting with new technologies, and cont
 *"Build things that matter. Keep learning. Never stop improving."*
 ## 📜 Professional Credentials
 
-### ElevanceSkills – Data Science Internship
+## 📜 ElevanceSkills – Data Science Internship
 
-- 📄 [Internship Experience Letter](ElevanceSkills-Data%20Science-Experience-Letter.pdf)
-- 🏆 [Letter of Recommendation](ElevanceSkills-Data%20Science-LOR-Letter.pdf)
-- [View Internship Certificate](https://github.com/mabhishekworks-crypto/mabhishekworks-crypto/blob/main/elevanceskills-Data-Science-Internship-Certificate.pdf)
 **Internship Duration:** December 10 – December 22, 2026
+
+- 🎓 [Internship Completion Certificate](./elevanceskills-Data-Science-Internship-Certificate.pdf)
+- 📄 [Experience Letter](./ElevanceSkills-Data%20Science-Experience-Letter.pdf)
+- 🏆 [Letter of Recommendation](./ElevanceSkills-Data%20Science-LOR-Letter.pdf)
