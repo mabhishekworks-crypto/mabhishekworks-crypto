@@ -82,6 +82,6 @@ I believe in learning by building, experimenting with new technologies, and cont
 
 **Internship Duration:** December 10 – December 22, 2026
 
-- 🎓 [Internship Completion Certificate](./elevanceskills-Data-Science-Internship-Certificate.pdf)
+- 🎓 [Internship Completion Certificate](./ElevanceSkills-Data-Science-Internship-Certificate.pdf)
 - 📄 [Experience Letter](./ElevanceSkills-Data%20Science-Experience-Letter.pdf)
 - 🏆 [Letter of Recommendation](./ElevanceSkills-Data%20Science-LOR-Letter.pdf)
